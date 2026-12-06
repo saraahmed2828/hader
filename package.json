@@ -1,0 +1,16 @@
+{
+  "name": "hader",
+  "version": "1.0.0",
+  "description": "منصة حاضر لعرض الفعاليات والتسجيل الإلكتروني",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  }
+}

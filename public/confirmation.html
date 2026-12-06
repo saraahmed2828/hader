@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>حاضر - تأكيد التسجيل</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand">
+        <span class="brand-badge">ح</span>
+        <span>منصة حاضر</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/" class="nav-link">الفعاليات القادمة</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="card confirmation-card">
+        <div class="alert alert-success" style="margin-bottom: 4px;">تم تسجيلك في الفعالية بنجاح!</div>
+        <h1 class="card-title" style="font-size: 1.4rem;">أهلاً بك، <span id="participant-name"></span></h1>
+        <p style="color: var(--muted); margin: 0;">
+          احتفظ بكود التسجيل التالي لإبرازه عند الحضور:
+        </p>
+        <div id="registration-code" class="code-box">---</div>
+        <p id="event-title-note" style="color: var(--muted); margin: 0;"></p>
+        <div style="margin-top: 8px;">
+          <a href="/" class="btn btn-primary">العودة إلى الفعاليات القادمة</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">منصة حاضر &copy; 2026</div>
+  </footer>
+
+  <script src="/js/confirmation.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>حاضر - دخول الأدمن</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand">
+        <span class="brand-badge">ح</span>
+        <span>منصة حاضر</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/" class="nav-link">الفعاليات القادمة</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="card auth-card">
+        <h1 class="card-title" style="font-size: 1.4rem;">دخول لوحة تحكم الأدمن</h1>
+        <p style="color: var(--muted); margin: 0;">
+          أدخل كلمة مرور المسؤول لإدارة الفعاليات ومراجعة المسجّلين.
+        </p>
+
+        <div id="login-alert" class="alert alert-error hidden"></div>
+
+        <form id="login-form">
+          <div class="form-group">
+            <label for="password">كلمة المرور</label>
+            <input
+              type="password"
+              id="password"
+              name="password"
+              class="form-control"
+              required
+              autocomplete="current-password"
+              placeholder="أدخل كلمة المرور"
+            />
+          </div>
+          <button type="submit" id="login-btn" class="btn btn-primary btn-block">دخول</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">منصة حاضر &copy; 2026</div>
+  </footer>
+
+  <script src="/js/admin-login.js"></script>
+</body>
+</html>
